@@ -1,0 +1,329 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+
+}
+ body::-webkit-scrollbar{
+    display: none;
+}
+
+.main{
+    height:auto;
+    width: 100%;
+    background-color: black;
+    color: red;
+    border: 15px solid rgb(0, 0, 0);
+}
+ 
+ .headMenueBar{
+    width:100%;
+    height: 4em;
+    background-color:wheat;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+ }
+ .headMenueBarL{
+    width: 30vw;
+    height: 100%;
+    align-items: center;
+    display: flex;
+     /* background: #cb663b; */
+    padding: 10px;
+    text-transform: uppercase;
+    color: rgb(0, 0, 0);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+ }
+ 
+ .headMenueBarR{
+    width: 50vw;
+    height: 100%;
+    /* background: #cb3b3b; */
+    align-items: center;
+    display: flex;
+    justify-content: flex-end;
+    padding: 1em;
+ }
+ .boxMenue{
+    margin: 2px;
+    width: 70px;
+    height: 25px;
+    border-radius: 40px; 
+      border:1px solid rgb(0, 0, 0);
+      color: black;
+      text-align: center;
+      padding: 2px;
+ }
+
+
+ /* MEDIA QUARY FOR HANDSET */
+ @media screen and (max-width:720px) {
+    .headMenueBar{
+        display:block;
+        height: 6em;
+     }
+
+     .headMenueBarL{
+        width: 100vw;
+        height:40px;
+     }
+
+     .headMenueBarR{
+        width: 100%;
+        /* background: #961414; */
+        height:60%;
+        justify-content: space-evenly;
+         
+     }
+
+ }
+
+
+ .IntroTag{
+    width: 100%;
+    height: auto;
+    background-color:wheat;
+ }
+ .introCap{
+    text-align: center; 
+    color:#000000;
+    text-transform: uppercase;
+ }
+ .introCap>h1{
+    font-size: 12.3vw;
+    letter-spacing: 4px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+  }
+
+ .introCap>h3{
+    font-family:sans-serif;
+    font-size: 3em;
+    letter-spacing: 5px;
+ }
+
+
+/* MEDIA QUARY FOR HANDSET */
+ @media screen and (max-width:720px) {
+    .introCap>h1{
+        font-size: 12vw;
+        letter-spacing: 1px;
+     
+      }
+    .introCap>h3{
+        font-size: .8em;
+        letter-spacing:1px;
+     }
+    
+ }
+
+ .frontIntroPage{
+    width: 100%;
+    height: auto;
+    background-color:wheat;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 2% 5%;
+ }
+
+ .LeftContent{
+    width: 25vw;
+    height: 450px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 30px;
+    padding: 2%;
+    color: rgb(97, 98, 98);
+    font-family: sans-serif;
+   
+ }
+
+ .LeftContent>h2{
+    margin-top: 10em;
+ }
+ h2>a{
+    background-color:rgb(97, 98, 98);
+    padding: 3px;
+    color: black;
+    border-radius: 60%;
+ }
+
+
+ .Rightphoto{
+    width: 60vw;
+    height: 500px;
+    border-radius: 15px;
+    background-color: rgb(0, 0, 0);
+     overflow: hidden;
+  }
+
+ img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .4;
+    
+ }
+
+ /* MEDIA QUARY FOR HANDSET */
+ @media screen and (max-width:720px){
+
+   .frontIntroPage{
+      
+       display: block;
+         margin: 2em 0em;
+       }
+
+    .LeftContent{
+       height: 300px;
+       width: 80vw;
+       text-align: center;
+       padding:1em;
+       
+    }
+    .LeftContent > h2{
+       margin-top: 4em;
+    }
+
+
+    .Rightphoto{
+       width: 90vw;
+       height: 300px;
+       border-radius: 30px;
+       /* border-radius: 0%; */
+       margin: 1em -12px;
+    }
+
+
+}
+ 
+
+
+ .AboutMe{
+   width: 100%;
+   height: auto;
+   background-color:wheat;
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+   padding: 2% 5%;
+   font-weight: 400;
+   font-family: sans-serif;
+ }
+
+ .AboutMe>.LeftContent {
+   height: 350px;
+   background-color:transparent;
+    
+ }
+ .AboutMe> .Rightphoto{
+   height: 350px;
+   background-color:transparent;
+   padding:2rem 3rem;
+   color: #000000;
+    
+ }
+
+
+ /* MEDIA QUARY FOR HANDSET */
+ @media screen and (max-width:720px){
+    
+   .AboutMe{
+      display: block;  
+   }
+
+   .AboutMe>.LeftContent {
+      height:auto;
+     
+    }
+    .AboutMe> .Rightphoto{
+      height: auto;
+      padding:1rem;
+    }
+   
+}
+
+
+
+.gallery{
+   width:100%;
+   background-color: wheat;
+   display:inline-flex;
+   height: auto;
+   align-items: center;
+   justify-content: space-evenly;
+   padding:1rem 3rem;
+}
+
+.galleryCard{
+   width: 330px;
+   height: 250px;
+   background-color: rgb(0, 0, 0);
+   border-radius:20px;
+   /* opacity: .8; */
+   overflow: hidden;
+    
+}
+
+.futureedWorks{
+   width: 100%;
+   height: auto;
+     justify-items: center;
+    padding: 2rem;
+}
+
+.workedCard{
+   width: 85vw;
+   height: 120px;
+    border-radius: 16px;
+   margin: 1rem;
+   opacity: .7;
+   font-size:4.3vw;
+   text-align: center;
+   text-transform: uppercase;
+   font-family: sans-serif;
+   color: antiquewhite;
+
+}
+.workedCard:nth-child(1){
+   /* font-size:4.3vw; */
+   background-color: rgb(0, 0, 0);
+   color: antiquewhite;
+   /* text-transform: uppercase;
+   font-family: sans-serif; */
+ 
+   
+}
+
+@media screen and (max-width:720px) {
+   .workedCard:nth-child(1){
+     display: flex;
+     align-items: center;
+     justify-content: center;
+
+   }
+}
+.workedCard:nth-child(2){
+   background:url(./image/sumit.jpg);
+   background-position:center;
+   background-size: cover;
+    
+}
+.workedCard:nth-child(3){
+   background:url(./image/sumit\ \(5\).jpg);
+   background-position:center;
+   background-size: cover;
+  
+}
+.workedCard:nth-child(4){
+   background:url(./image/sumit\ \(6\).jpg);
+   background-position:center;
+   background-size: cover;
+  
+}
